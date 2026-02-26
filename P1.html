@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Programas en JavaScript</title>
+</head>
+<body>
+
+<h1>Aplicaciones con HTML y JavaScript</h1>
+
+<h2>1. Área de un Triángulo</h2>
+<button onclick="triangulo()">Calcular</button>
+
+<br><br>
+
+<h2>2. Volumen de una Esfera</h2>
+Radio:
+<input type="number" id="radio">
+<button onclick="esfera()">Calcular</button>
+<p id="res1"></p>
+
+<br>
+
+<h2>3. Pesos a Dólares</h2>
+Pesos:
+<input type="number" id="pesos"><br><br>
+Tipo de cambio:
+<input type="number" id="cambio"><br><br>
+<button onclick="dolares()">Convertir</button>
+<p id="res2"></p>
+
+
+<script>
+
+
+function triangulo(){
+    var base = prompt("Escribe la base:");
+    var altura = prompt("Escribe la altura:");
+
+    var area = (base * altura) / 2;
+
+    alert("El área es: " + area);
+}
+
+function esfera(){
+    var r = document.getElementById("radio").value;
+
+    var v = (4/3) * Math.PI * r * r * r;
+
+    document.getElementById("res1").innerHTML =
+    "Volumen: " + v;
+}
+
+function dolares(){
+    var p = document.getElementById("pesos").value;
+    var c = document.getElementById("cambio").value;
+
+    var d = p / c;
+
+    document.getElementById("res2").innerHTML =
+    "Dólares: " + d;
+}
+
+</script>
+
+</body>
+</html>
